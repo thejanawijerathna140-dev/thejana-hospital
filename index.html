@@ -1,0 +1,2105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thejana Hospital – Your Health, Our Priority</title>
+  <meta name="description" content="Thejana Hospital offers world-class healthcare with specialist doctors, 24/7 emergency services, and compassionate patient care. Book your appointment today." />
+  <meta name="keywords" content="Thejana Hospital, hospital Sri Lanka, doctor appointment, emergency care, cardiology, pediatrics, surgery" />
+  <meta property="og:title" content="Thejana Hospital – Your Health, Our Priority" />
+  <meta property="og:description" content="Compassionate care, expert doctors, modern facilities. Book your appointment today." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --blue: #0A74DA;
+      --blue-dark: #0558a8;
+      --blue-light: #e8f2fd;
+      --green: #1bba6a;
+      --green-dark: #15944f;
+      --red: #e53935;
+      --white: #ffffff;
+      --grey-50: #f7f9fc;
+      --grey-100: #eef1f7;
+      --grey-200: #dde2ee;
+      --grey-400: #9aa3b8;
+      --grey-600: #5a6378;
+      --grey-800: #2c3347;
+      --grey-900: #141929;
+      --font-display: 'Fraunces', serif;
+      --font-body: 'DM Sans', sans-serif;
+      --radius: 12px;
+      --radius-lg: 20px;
+      --shadow-sm: 0 2px 8px rgba(10,116,218,0.08);
+      --shadow-md: 0 8px 32px rgba(10,116,218,0.12);
+      --shadow-lg: 0 20px 60px rgba(10,116,218,0.15);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--grey-800);
+      background: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    /* ============ UTILITY ============ */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 80px 0; }
+    .section-sm { padding: 48px 0; }
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 4vw, 44px);
+      font-weight: 700;
+      color: var(--grey-900);
+      line-height: 1.2;
+    }
+    .section-subtitle {
+      font-size: 17px;
+      color: var(--grey-600);
+      margin-top: 12px;
+      max-width: 560px;
+    }
+    .section-header { margin-bottom: 52px; }
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--blue-light);
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 100px;
+      margin-bottom: 16px;
+    }
+    .tag-green { background: #e8f8f0; color: var(--green-dark); }
+
+    /* ============ BUTTONS ============ */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 100px;
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--blue);
+      color: var(--white);
+      box-shadow: 0 4px 16px rgba(10,116,218,0.3);
+    }
+    .btn-primary:hover { background: var(--blue-dark); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(10,116,218,0.4); }
+    .btn-emergency {
+      background: var(--red);
+      color: var(--white);
+      box-shadow: 0 4px 16px rgba(229,57,53,0.3);
+      animation: pulse-red 2s infinite;
+    }
+    .btn-emergency:hover { background: #c62828; transform: translateY(-1px); }
+    .btn-green {
+      background: var(--green);
+      color: var(--white);
+      box-shadow: 0 4px 16px rgba(27,186,106,0.3);
+    }
+    .btn-green:hover { background: var(--green-dark); transform: translateY(-1px); }
+    .btn-outline {
+      background: transparent;
+      color: var(--blue);
+      border: 2px solid var(--blue);
+    }
+    .btn-outline:hover { background: var(--blue-light); }
+    .btn-white {
+      background: var(--white);
+      color: var(--blue);
+      box-shadow: var(--shadow-md);
+    }
+    .btn-white:hover { background: var(--grey-50); transform: translateY(-1px); }
+    .btn-lg { padding: 18px 36px; font-size: 16px; }
+
+    @keyframes pulse-red {
+      0%, 100% { box-shadow: 0 4px 16px rgba(229,57,53,0.3); }
+      50% { box-shadow: 0 4px 24px rgba(229,57,53,0.6); }
+    }
+
+    /* ============ EMERGENCY BANNER ============ */
+    .emergency-banner {
+      background: var(--red);
+      color: var(--white);
+      text-align: center;
+      padding: 10px 24px;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      position: relative;
+      z-index: 1000;
+    }
+    .emergency-banner a { color: var(--white); text-decoration: underline; }
+    .emergency-banner .pulse-dot {
+      display: inline-block;
+      width: 8px; height: 8px;
+      background: #fff;
+      border-radius: 50%;
+      margin-right: 8px;
+      animation: blink 1s infinite;
+    }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+    /* ============ HEADER ============ */
+    .header {
+      position: sticky;
+      top: 0;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--grey-100);
+      z-index: 999;
+      transition: box-shadow 0.2s;
+    }
+    .header.scrolled { box-shadow: var(--shadow-md); }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+      gap: 24px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-mark {
+      width: 44px; height: 44px;
+      background: linear-gradient(135deg, var(--blue), #3a9ff0);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .logo-mark svg { width: 24px; height: 24px; fill: white; }
+    .logo-text { display: flex; flex-direction: column; }
+    .logo-name {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--grey-900);
+      line-height: 1;
+    }
+    .logo-tagline { font-size: 11px; color: var(--grey-400); letter-spacing: 0.05em; }
+
+    nav { display: flex; align-items: center; gap: 4px; }
+    nav a {
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--grey-600);
+      transition: all 0.15s;
+    }
+    nav a:hover { color: var(--blue); background: var(--blue-light); }
+    nav a.active { color: var(--blue); font-weight: 600; }
+
+    .header-actions { display: flex; align-items: center; gap: 10px; }
+    .header-phone {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--grey-800);
+    }
+    .header-phone svg { color: var(--green); }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 8px;
+      border-radius: 8px;
+    }
+    .hamburger span {
+      display: block;
+      width: 22px; height: 2px;
+      background: var(--grey-800);
+      border-radius: 2px;
+      transition: all 0.2s;
+    }
+    .mobile-nav {
+      display: none;
+      flex-direction: column;
+      background: var(--white);
+      border-top: 1px solid var(--grey-100);
+      padding: 16px 24px;
+      gap: 4px;
+    }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a {
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--grey-800);
+    }
+    .mobile-nav a:hover { background: var(--blue-light); color: var(--blue); }
+
+    /* ============ HERO ============ */
+    .hero {
+      background: linear-gradient(135deg, #f0f6ff 0%, #e8f5ff 50%, #f0fff7 100%);
+      position: relative;
+      overflow: hidden;
+      padding: 72px 0 80px;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -100px; right: -100px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(10,116,218,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -100px; left: -50px;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(27,186,106,0.07) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: white;
+      border: 1px solid var(--grey-200);
+      border-radius: 100px;
+      padding: 6px 16px 6px 8px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--grey-600);
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .hero-badge .dot {
+      width: 8px; height: 8px;
+      background: var(--green);
+      border-radius: 50%;
+      animation: blink 1.5s infinite;
+    }
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(36px, 5vw, 60px);
+      font-weight: 900;
+      color: var(--grey-900);
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--blue);
+      position: relative;
+    }
+    .hero h1 em::after {
+      content: '';
+      position: absolute;
+      bottom: 2px; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--blue), var(--green));
+      border-radius: 4px;
+      opacity: 0.3;
+    }
+    .hero-desc {
+      font-size: 18px;
+      color: var(--grey-600);
+      line-height: 1.7;
+      margin-bottom: 36px;
+      max-width: 480px;
+    }
+    .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 48px; }
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+      padding-top: 32px;
+      border-top: 1px solid var(--grey-200);
+    }
+    .hero-stat { }
+    .hero-stat-num {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--grey-900);
+      line-height: 1;
+    }
+    .hero-stat-label { font-size: 13px; color: var(--grey-400); margin-top: 4px; }
+
+    .hero-visual {
+      position: relative;
+    }
+    .hero-img-wrap {
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      aspect-ratio: 4/5;
+      background: linear-gradient(135deg, #c8e6ff, #b8f0d8);
+    }
+    .hero-img-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      color: var(--blue);
+    }
+    .hero-img-placeholder svg { width: 80px; height: 80px; opacity: 0.5; }
+    .hero-img-placeholder p { font-size: 13px; color: var(--grey-400); }
+
+    .hero-card {
+      position: absolute;
+      background: white;
+      border-radius: 16px;
+      padding: 16px 20px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .hero-card-1 { bottom: 32px; left: -32px; }
+    .hero-card-2 { top: 40px; right: -28px; }
+    .hero-card-icon {
+      width: 44px; height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .hero-card-icon.blue { background: var(--blue-light); }
+    .hero-card-icon.green { background: #e8f8f0; }
+    .hero-card-icon svg { width: 22px; height: 22px; }
+    .hero-card-text strong { display: block; font-size: 15px; font-weight: 700; color: var(--grey-900); }
+    .hero-card-text span { font-size: 12px; color: var(--grey-400); }
+
+    /* ============ QUICK ACTIONS ============ */
+    .quick-actions {
+      background: var(--white);
+      padding: 0;
+      margin-top: -32px;
+      position: relative;
+      z-index: 2;
+    }
+    .quick-actions-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      background: white;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      border: 1px solid var(--grey-100);
+    }
+    .quick-action {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 28px 16px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.2s;
+      border-right: 1px solid var(--grey-100);
+      text-decoration: none;
+    }
+    .quick-action:last-child { border-right: none; }
+    .quick-action:hover { background: var(--blue-light); }
+    .quick-action:hover .qa-icon { background: var(--blue); }
+    .quick-action:hover .qa-icon svg { color: white; }
+    .qa-icon {
+      width: 52px; height: 52px;
+      border-radius: 14px;
+      background: var(--grey-100);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s;
+    }
+    .qa-icon svg { width: 24px; height: 24px; color: var(--blue); transition: color 0.2s; }
+    .qa-label { font-size: 13px; font-weight: 600; color: var(--grey-800); }
+    .qa-sub { font-size: 11px; color: var(--grey-400); }
+
+    /* ============ TRUST BAR ============ */
+    .trust-bar {
+      background: var(--blue);
+      padding: 40px 0;
+    }
+    .trust-bar-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px;
+      text-align: center;
+    }
+    .trust-item { color: white; }
+    .trust-num {
+      font-family: var(--font-display);
+      font-size: 40px;
+      font-weight: 700;
+      line-height: 1;
+    }
+    .trust-label { font-size: 14px; opacity: 0.8; margin-top: 6px; }
+    .trust-divider {
+      width: 1px;
+      background: rgba(255,255,255,0.2);
+    }
+
+    /* ============ SERVICES ============ */
+    .services { background: var(--grey-50); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .service-card {
+      background: white;
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      border: 1px solid var(--grey-100);
+      transition: all 0.25s;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: var(--blue);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.25s;
+    }
+    .service-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: var(--blue-light); }
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-icon {
+      width: 60px; height: 60px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+    .service-icon svg { width: 30px; height: 30px; }
+    .s-blue { background: var(--blue-light); }
+    .s-blue svg { color: var(--blue); }
+    .s-green { background: #e8f8f0; }
+    .s-green svg { color: var(--green-dark); }
+    .s-purple { background: #f3eeff; }
+    .s-purple svg { color: #7c3aed; }
+    .s-orange { background: #fff4e5; }
+    .s-orange svg { color: #f97316; }
+    .s-pink { background: #ffeef3; }
+    .s-pink svg { color: #e91e8c; }
+    .s-teal { background: #e4f8f5; }
+    .s-teal svg { color: #0d9488; }
+    .service-card h3 { font-size: 18px; font-weight: 700; color: var(--grey-900); margin-bottom: 10px; }
+    .service-card p { font-size: 14px; color: var(--grey-600); line-height: 1.6; margin-bottom: 20px; }
+    .service-link { font-size: 14px; font-weight: 600; color: var(--blue); display: flex; align-items: center; gap: 4px; }
+    .service-link:hover { gap: 8px; }
+
+    /* ============ DOCTORS ============ */
+    .doctors-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+    .doctor-card {
+      background: white;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--grey-100);
+      transition: all 0.25s;
+    }
+    .doctor-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .doctor-photo {
+      aspect-ratio: 3/4;
+      background: linear-gradient(135deg, #c8e6ff, #e8f8f0);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .doctor-photo svg { width: 80px; height: 80px; color: rgba(10,116,218,0.3); }
+    .doctor-avail {
+      position: absolute;
+      top: 12px; right: 12px;
+      background: var(--green);
+      color: white;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 100px;
+    }
+    .doctor-info { padding: 20px; }
+    .doctor-info h3 { font-size: 16px; font-weight: 700; color: var(--grey-900); }
+    .doctor-spec { font-size: 13px; color: var(--blue); font-weight: 500; margin: 4px 0; }
+    .doctor-exp { font-size: 12px; color: var(--grey-400); margin-bottom: 14px; }
+    .doctor-stars { display: flex; align-items: center; gap: 4px; margin-bottom: 14px; }
+    .doctor-stars span { font-size: 12px; color: var(--grey-400); margin-left: 4px; }
+    .star { color: #fbbf24; font-size: 14px; }
+    .doctor-book {
+      width: 100%;
+      padding: 10px;
+      background: var(--blue-light);
+      color: var(--blue);
+      font-weight: 600;
+      font-size: 13px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-family: var(--font-body);
+    }
+    .doctor-book:hover { background: var(--blue); color: white; }
+
+    .dept-filter {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+    }
+    .filter-btn {
+      padding: 8px 18px;
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 2px solid var(--grey-200);
+      background: white;
+      color: var(--grey-600);
+      cursor: pointer;
+      transition: all 0.15s;
+      font-family: var(--font-body);
+    }
+    .filter-btn.active, .filter-btn:hover {
+      border-color: var(--blue);
+      background: var(--blue);
+      color: white;
+    }
+
+    /* ============ APPOINTMENT SECTION ============ */
+    .appointment-section {
+      background: linear-gradient(135deg, var(--blue) 0%, #1a8fe8 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .appointment-section::before {
+      content: '';
+      position: absolute;
+      top: -50%; right: -10%;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(255,255,255,0.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .appt-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+    .appt-info { color: white; }
+    .appt-info .tag { background: rgba(255,255,255,0.15); color: white; }
+    .appt-info h2 { font-family: var(--font-display); font-size: clamp(28px,4vw,40px); font-weight: 700; margin-bottom: 16px; }
+    .appt-info p { font-size: 17px; opacity: 0.85; line-height: 1.7; margin-bottom: 32px; }
+    .appt-feature {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .appt-feature-icon {
+      width: 36px; height: 36px;
+      background: rgba(255,255,255,0.15);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .appt-feature-icon svg { width: 18px; height: 18px; color: white; }
+    .appt-feature span { font-size: 15px; opacity: 0.9; }
+
+    .appt-form-card {
+      background: white;
+      border-radius: 24px;
+      padding: 40px;
+      box-shadow: 0 24px 80px rgba(0,0,0,0.15);
+    }
+    .appt-form-card h3 {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--grey-900);
+      margin-bottom: 24px;
+    }
+    .form-group { margin-bottom: 18px; }
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--grey-600);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 13px 16px;
+      border: 2px solid var(--grey-200);
+      border-radius: 10px;
+      font-size: 15px;
+      font-family: var(--font-body);
+      color: var(--grey-800);
+      background: var(--grey-50);
+      transition: border-color 0.2s;
+      outline: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--blue);
+      background: white;
+    }
+    .form-group input.error,
+    .form-group select.error { border-color: var(--red); }
+    .error-msg { font-size: 12px; color: var(--red); margin-top: 4px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: 24px;
+    }
+    .form-success.show { display: block; }
+    .form-success svg { width: 60px; height: 60px; color: var(--green); margin: 0 auto 16px; }
+    .form-success h4 { font-size: 20px; font-weight: 700; color: var(--grey-900); margin-bottom: 8px; }
+    .form-success p { font-size: 15px; color: var(--grey-600); }
+
+    /* ============ TESTIMONIALS ============ */
+    .testimonials { background: var(--grey-50); }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .testimonial-card {
+      background: white;
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      border: 1px solid var(--grey-100);
+      transition: all 0.2s;
+    }
+    .testimonial-card:hover { box-shadow: var(--shadow-md); }
+    .testimonial-stars { display: flex; gap: 3px; margin-bottom: 16px; }
+    .testimonial-text {
+      font-size: 15px;
+      color: var(--grey-600);
+      line-height: 1.7;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+    .testimonial-author { display: flex; align-items: center; gap: 12px; }
+    .author-avatar {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--blue-light), #e8f8f0);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--blue);
+      flex-shrink: 0;
+    }
+    .author-name { font-size: 15px; font-weight: 700; color: var(--grey-900); }
+    .author-type { font-size: 12px; color: var(--grey-400); }
+    .testimonial-card.featured {
+      background: var(--blue);
+      border-color: var(--blue);
+    }
+    .testimonial-card.featured .testimonial-text { color: rgba(255,255,255,0.85); }
+    .testimonial-card.featured .author-name { color: white; }
+    .testimonial-card.featured .author-type { color: rgba(255,255,255,0.6); }
+    .testimonial-card.featured .author-avatar { background: rgba(255,255,255,0.2); color: white; }
+
+    /* ============ EMERGENCY SECTION ============ */
+    .emergency-section {
+      background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+      padding: 80px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .emergency-section::after {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(229,57,53,0.1) 0%, transparent 70%);
+    }
+    .emergency-inner {
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+    .emergency-inner .tag-red {
+      background: rgba(229,57,53,0.2);
+      color: #ff6b6b;
+    }
+    .emergency-inner h2 {
+      font-family: var(--font-display);
+      font-size: clamp(32px,5vw,56px);
+      font-weight: 900;
+      color: white;
+      margin-bottom: 16px;
+    }
+    .emergency-inner p { font-size: 18px; color: rgba(255,255,255,0.7); margin-bottom: 40px; max-width: 500px; margin-left: auto; margin-right: auto; }
+    .emergency-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .emergency-number {
+      font-family: var(--font-display);
+      font-size: 48px;
+      font-weight: 900;
+      color: var(--red);
+      letter-spacing: -2px;
+      margin-bottom: 8px;
+    }
+
+    /* ============ BLOG ============ */
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .blog-card {
+      background: white;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--grey-100);
+      transition: all 0.25s;
+    }
+    .blog-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .blog-img {
+      aspect-ratio: 16/9;
+      background: linear-gradient(135deg, var(--blue-light), #e8f8f0);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .blog-img svg { width: 48px; height: 48px; color: var(--blue); opacity: 0.4; }
+    .blog-content { padding: 24px; }
+    .blog-cat {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--blue);
+      margin-bottom: 10px;
+    }
+    .blog-card h3 { font-size: 17px; font-weight: 700; color: var(--grey-900); margin-bottom: 10px; line-height: 1.4; }
+    .blog-card p { font-size: 14px; color: var(--grey-600); line-height: 1.6; margin-bottom: 20px; }
+    .blog-meta { display: flex; align-items: center; gap: 16px; font-size: 12px; color: var(--grey-400); }
+    .blog-read-more { font-size: 14px; font-weight: 600; color: var(--blue); display: flex; align-items: center; gap: 4px; margin-top: 12px; }
+
+    /* ============ MAP / CONTACT SECTION ============ */
+    .contact-section { background: var(--grey-50); }
+    .contact-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+    .contact-info h2 { font-family: var(--font-display); font-size: clamp(24px,3vw,36px); font-weight: 700; color: var(--grey-900); margin-bottom: 12px; }
+    .contact-info > p { font-size: 16px; color: var(--grey-600); margin-bottom: 36px; }
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .contact-item-icon {
+      width: 44px; height: 44px;
+      border-radius: 12px;
+      background: var(--blue-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .contact-item-icon svg { width: 20px; height: 20px; color: var(--blue); }
+    .contact-item strong { display: block; font-size: 15px; color: var(--grey-900); font-weight: 700; }
+    .contact-item span { font-size: 14px; color: var(--grey-600); }
+    .map-placeholder {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      height: 300px;
+      background: linear-gradient(135deg, #c8e6ff, #b8f0d8);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      color: var(--blue);
+      margin-top: 32px;
+      border: 1px solid var(--grey-200);
+    }
+    .map-placeholder svg { width: 48px; height: 48px; opacity: 0.5; }
+    .map-placeholder p { font-size: 14px; color: var(--grey-400); }
+    .contact-form-wrap {
+      background: white;
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      border: 1px solid var(--grey-100);
+      box-shadow: var(--shadow-sm);
+    }
+    .contact-form-wrap h3 {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--grey-900);
+      margin-bottom: 24px;
+    }
+
+    /* ============ FOOTER ============ */
+    footer {
+      background: var(--grey-900);
+      color: white;
+      padding: 64px 0 32px;
+    }
+    .footer-inner {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+    .footer-brand .logo-name { color: white; font-size: 22px; }
+    .footer-brand .logo-tagline { color: rgba(255,255,255,0.4); }
+    .footer-brand p { font-size: 14px; color: rgba(255,255,255,0.6); line-height: 1.7; margin: 16px 0 24px; }
+    .footer-socials { display: flex; gap: 10px; }
+    .social-btn {
+      width: 38px; height: 38px;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.15s;
+      border: none;
+    }
+    .social-btn:hover { background: var(--blue); }
+    .social-btn svg { width: 16px; height: 16px; color: white; }
+    .footer-col h4 { font-size: 14px; font-weight: 700; color: rgba(255,255,255,0.9); margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.06em; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul li a { font-size: 14px; color: rgba(255,255,255,0.55); transition: color 0.15s; }
+    .footer-col ul li a:hover { color: white; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      color: rgba(255,255,255,0.4);
+    }
+    .footer-cert {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .cert-badge {
+      background: rgba(255,255,255,0.08);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      color: rgba(255,255,255,0.7);
+    }
+
+    /* ============ FLOATING BUTTON ============ */
+    .floating-btn {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 12px;
+    }
+    .float-label {
+      background: var(--grey-900);
+      color: white;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 100px;
+      opacity: 0;
+      transform: translateX(8px);
+      transition: all 0.2s;
+      pointer-events: none;
+      white-space: nowrap;
+    }
+    .float-item:hover .float-label { opacity: 1; transform: translateX(0); }
+    .float-item { display: flex; align-items: center; gap: 10px; }
+    .float-cta-btn {
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      transition: all 0.2s;
+      flex-shrink: 0;
+    }
+    .float-cta-btn:hover { transform: scale(1.08); }
+    .float-cta-btn.appt { background: var(--blue); }
+    .float-cta-btn.call { background: var(--red); animation: pulse-red 2s infinite; }
+    .float-cta-btn svg { width: 24px; height: 24px; color: white; }
+
+    /* ============ MODAL ============ */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+      backdrop-filter: blur(4px);
+      z-index: 10000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal {
+      background: white;
+      border-radius: 24px;
+      padding: 40px;
+      width: 100%;
+      max-width: 480px;
+      position: relative;
+      box-shadow: 0 32px 80px rgba(0,0,0,0.2);
+      animation: modalIn 0.25s ease;
+    }
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(20px) scale(0.97); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .modal-close {
+      position: absolute;
+      top: 16px; right: 16px;
+      width: 32px; height: 32px;
+      border-radius: 50%;
+      background: var(--grey-100);
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      color: var(--grey-600);
+    }
+    .modal-close:hover { background: var(--grey-200); }
+    .modal h3 { font-family: var(--font-display); font-size: 24px; font-weight: 700; color: var(--grey-900); margin-bottom: 6px; }
+    .modal > p { font-size: 14px; color: var(--grey-600); margin-bottom: 28px; }
+
+    /* ============ CERTIFICATIONS ============ */
+    .certs-section { padding: 40px 0; border-top: 1px solid var(--grey-100); border-bottom: 1px solid var(--grey-100); }
+    .certs-inner { display: flex; align-items: center; justify-content: center; gap: 48px; flex-wrap: wrap; }
+    .cert-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--grey-400);
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .cert-icon { width: 36px; height: 36px; }
+
+    /* ============ RESPONSIVE ============ */
+    @media (max-width: 1024px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+      .hero-visual { display: none; }
+      .doctors-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-inner { grid-template-columns: 1fr 1fr; gap: 32px; }
+    }
+
+    @media (max-width: 768px) {
+      .section { padding: 56px 0; }
+      .services-grid { grid-template-columns: 1fr 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .blog-grid { grid-template-columns: 1fr; }
+      .trust-bar-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+      .quick-actions-grid { grid-template-columns: repeat(2, 1fr); }
+      .appt-inner { grid-template-columns: 1fr; gap: 40px; }
+      .contact-inner { grid-template-columns: 1fr; gap: 40px; }
+      .footer-inner { grid-template-columns: 1fr; gap: 32px; }
+      .footer-bottom { flex-direction: column; gap: 16px; text-align: center; }
+      nav { display: none; }
+      .hamburger { display: flex; }
+      .header-actions .btn { display: none; }
+      .form-row { grid-template-columns: 1fr; }
+      .hero-stats { gap: 20px; }
+      .doctors-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 480px) {
+      .services-grid { grid-template-columns: 1fr; }
+      .doctors-grid { grid-template-columns: 1fr; }
+      .quick-actions-grid { grid-template-columns: repeat(2, 1fr); }
+      .trust-bar-grid { grid-template-columns: 1fr 1fr; }
+      .emergency-actions { flex-direction: column; align-items: center; }
+      .hero-ctas { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Emergency Banner -->
+<div class="emergency-banner">
+  <span class="pulse-dot"></span>
+  🚨 24/7 Emergency Services Available &nbsp;|&nbsp;
+  <a href="tel:+94112345678">Call Now: +94 11 234 5678</a>
+  &nbsp;|&nbsp; Ambulance: <a href="tel:+94117654321">+94 11 765 4321</a>
+</div>
+
+<!-- Header -->
+<header class="header" id="header">
+  <div class="header-inner">
+    <a class="logo" href="#home">
+      <div class="logo-mark">
+        <svg viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2zm-7 14a1 1 0 01-1-1v-4H7a1 1 0 010-2h4V6a1 1 0 012 0v4h4a1 1 0 010 2h-4v4a1 1 0 01-1 1z"/></svg>
+      </div>
+      <div class="logo-text">
+        <span class="logo-name">Thejana Hospital</span>
+        <span class="logo-tagline">Excellence in Healthcare</span>
+      </div>
+    </a>
+
+    <nav>
+      <a href="#home" class="active">Home</a>
+      <a href="#services">Services</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#appointment">Appointments</a>
+      <a href="#contact">Contact</a>
+      <a href="#blog">Blog</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="tel:+94112345678" class="header-phone">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+        +94 11 234 5678
+      </a>
+      <button class="btn btn-primary" onclick="openModal()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
+        Book Appointment
+      </button>
+    </div>
+
+    <div class="hamburger" id="hamburger" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#doctors">Doctors</a>
+    <a href="#appointment">Appointments</a>
+    <a href="#emergency">Emergency</a>
+    <a href="#contact">Contact</a>
+    <a href="#blog">Health Blog</a>
+    <button class="btn btn-primary" onclick="openModal()" style="margin-top:8px;width:100%;justify-content:center;">Book Appointment</button>
+    <a href="tel:+94112345678" class="btn btn-emergency" style="margin-top:4px;justify-content:center;">
+      📞 Emergency: +94 11 234 5678
+    </a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Accepting New Patients • Walk-ins Welcome
+        </div>
+        <h1>Your Health,<br/><em>Our Priority</em></h1>
+        <p class="hero-desc">
+          Compassionate care from world-class specialists. Thejana Hospital combines cutting-edge medical technology with a warm, patient-first approach to deliver healthcare you can trust.
+        </p>
+        <div class="hero-ctas">
+          <button class="btn btn-primary btn-lg" onclick="openModal()">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
+            Book Appointment
+          </button>
+          <a href="tel:+94112345678" class="btn btn-emergency btn-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+            Call Emergency
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-num">25+</div>
+            <div class="hero-stat-label">Years of Care</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">150k+</div>
+            <div class="hero-stat-label">Patients Treated</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">80+</div>
+            <div class="hero-stat-label">Specialist Doctors</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">98%</div>
+            <div class="hero-stat-label">Patient Satisfaction</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-img-wrap">
+          <div class="hero-img-placeholder">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+            <p>Medical Team Photo</p>
+          </div>
+          <div class="hero-card hero-card-1">
+            <div class="hero-card-icon green">
+              <svg viewBox="0 0 24 24" fill="currentColor" style="color:#1bba6a"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+            </div>
+            <div class="hero-card-text">
+              <strong>Appointment Confirmed</strong>
+              <span>Dr. Perera • Today 2:30 PM</span>
+            </div>
+          </div>
+          <div class="hero-card hero-card-2">
+            <div class="hero-card-icon blue">
+              <svg viewBox="0 0 24 24" fill="currentColor" style="color:#0A74DA"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg>
+            </div>
+            <div class="hero-card-text">
+              <strong>24/7 Emergency</strong>
+              <span>Always available</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUICK ACTIONS -->
+<section class="quick-actions section-sm">
+  <div class="container">
+    <div class="quick-actions-grid">
+      <a class="quick-action" onclick="openModal()" href="#">
+        <div class="qa-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
+        </div>
+        <div class="qa-label">Book Appointment</div>
+        <div class="qa-sub">Available today</div>
+      </a>
+      <a class="quick-action" href="#doctors">
+        <div class="qa-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+        </div>
+        <div class="qa-label">Find a Doctor</div>
+        <div class="qa-sub">80+ specialists</div>
+      </a>
+      <a class="quick-action" href="tel:+94112345678">
+        <div class="qa-icon" style="background:#fff0f0;">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="color:#e53935"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+        </div>
+        <div class="qa-label">Emergency Contact</div>
+        <div class="qa-sub">24/7 hotline</div>
+      </a>
+      <a class="quick-action" href="#">
+        <div class="qa-icon" style="background:#f0f8f0;">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="color:#1bba6a"><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+        </div>
+        <div class="qa-label">Online Consultation</div>
+        <div class="qa-sub">Video call available</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="container">
+    <div class="trust-bar-grid">
+      <div class="trust-item">
+        <div class="trust-num">25+</div>
+        <div class="trust-label">Years Serving Sri Lanka</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-num">150,000+</div>
+        <div class="trust-label">Patients Successfully Treated</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-num">80+</div>
+        <div class="trust-label">Specialist Doctors</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-num">98%</div>
+        <div class="trust-label">Patient Satisfaction Rate</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CERTIFICATIONS -->
+<div class="certs-section">
+  <div class="container">
+    <div class="certs-inner">
+      <div class="cert-item">
+        <svg class="cert-icon" viewBox="0 0 24 24" fill="#0A74DA"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+        JCI Accredited
+      </div>
+      <div class="cert-item">
+        <svg class="cert-icon" viewBox="0 0 24 24" fill="#1bba6a"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        ISO 9001:2015 Certified
+      </div>
+      <div class="cert-item">
+        <svg class="cert-icon" viewBox="0 0 24 24" fill="#7c3aed"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z"/></svg>
+        Ministry of Health Approved
+      </div>
+      <div class="cert-item">
+        <svg class="cert-icon" viewBox="0 0 24 24" fill="#f97316"><path d="M12 22c5.52 0 10-4.48 10-10S17.52 2 12 2 2 6.48 2 12s4.48 10 10 10zm1-14h-2v6h2V8zm0 8h-2v2h2v-2z"/></svg>
+        NABH Certified
+      </div>
+      <div class="cert-item">
+        <svg class="cert-icon" viewBox="0 0 24 24" fill="#0d9488"><path d="M20 6h-2.18c.07-.44.18-.88.18-1.34C18 2.54 15.82 1 13.5 1c-1.36 0-2.6.56-3.5 1.46C9.1 1.56 7.86 1 6.5 1 4.18 1 2 2.54 2 4.66c0 .46.11.9.18 1.34H0v14h24V6h-4zm-8 11L6 11.77l1.41-1.41L12 14.94l8.59-8.59L22 7.76 12 17z"/></svg>
+        Best Hospital Award 2024
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="section-header">
+      <div class="tag">Our Departments</div>
+      <h2 class="section-title">World-Class Medical<br/>Specialties Under One Roof</h2>
+      <p class="section-subtitle">Expert care across all major medical disciplines with state-of-the-art equipment and compassionate professionals.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon s-blue">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z"/></svg>
+        </div>
+        <h3>Cardiology</h3>
+        <p>Advanced heart care with cardiac catheterization, echocardiography, and minimally invasive procedures by leading cardiologists.</p>
+        <a href="#" class="service-link">Explore Department →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon s-green">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+        </div>
+        <h3>Pediatrics</h3>
+        <p>Gentle, expert care for your little ones from birth through adolescence. Child-friendly environment with specialized pediatricians.</p>
+        <a href="#" class="service-link">Explore Department →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon s-purple">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg>
+        </div>
+        <h3>General Surgery</h3>
+        <p>Laparoscopic and open surgical procedures with precision techniques, short recovery times, and comprehensive post-operative care.</p>
+        <a href="#" class="service-link">Explore Department →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon s-orange">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+        </div>
+        <h3>Emergency Care</h3>
+        <p>24/7 trauma and emergency services with advanced resuscitation units, on-call specialists, and rapid triage protocols.</p>
+        <a href="#" class="service-link">Explore Department →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon s-pink">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5.5 14H9.5V15h4v2zm2.5-4H8V7h8v6z"/></svg>
+        </div>
+        <h3>Gynaecology & Obstetrics</h3>
+        <p>Complete women's healthcare including prenatal care, delivery suites, laparoscopic surgery, and reproductive medicine.</p>
+        <a href="#" class="service-link">Explore Department →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon s-teal">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11 7h2v2h-2zm0 4h2v6h-2zm1-9C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
+        </div>
+        <h3>Neurology</h3>
+        <p>Expert diagnosis and treatment of neurological conditions including stroke care, epilepsy management, and neurodegenerative diseases.</p>
+        <a href="#" class="service-link">Explore Department →</a>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+      <a href="#" class="btn btn-outline">View All 18 Departments</a>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+<section class="section" id="doctors">
+  <div class="container">
+    <div class="section-header">
+      <div class="tag">Meet Our Team</div>
+      <h2 class="section-title">Expert Doctors,<br/>Exceptional Care</h2>
+      <p class="section-subtitle">Our board-certified specialists bring decades of experience and a commitment to your well-being.</p>
+    </div>
+    <div class="dept-filter" id="deptFilter">
+      <button class="filter-btn active" data-dept="all" onclick="filterDoctors(this, 'all')">All Departments</button>
+      <button class="filter-btn" data-dept="cardiology" onclick="filterDoctors(this, 'cardiology')">Cardiology</button>
+      <button class="filter-btn" data-dept="pediatrics" onclick="filterDoctors(this, 'pediatrics')">Pediatrics</button>
+      <button class="filter-btn" data-dept="surgery" onclick="filterDoctors(this, 'surgery')">Surgery</button>
+      <button class="filter-btn" data-dept="neurology" onclick="filterDoctors(this, 'neurology')">Neurology</button>
+      <button class="filter-btn" data-dept="gynaecology" onclick="filterDoctors(this, 'gynaecology')">Gynaecology</button>
+    </div>
+    <div class="doctors-grid" id="doctorsGrid">
+      <div class="doctor-card" data-dept="cardiology">
+        <div class="doctor-photo">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+          <span class="doctor-avail">Available</span>
+        </div>
+        <div class="doctor-info">
+          <h3>Dr. Sunil Perera</h3>
+          <div class="doctor-spec">Interventional Cardiologist</div>
+          <div class="doctor-exp">MBBS, MD, FRCPC • 18 years exp.</div>
+          <div class="doctor-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            <span>5.0 (124 reviews)</span>
+          </div>
+          <button class="doctor-book" onclick="openModal()">Book Appointment</button>
+        </div>
+      </div>
+      <div class="doctor-card" data-dept="pediatrics">
+        <div class="doctor-photo" style="background: linear-gradient(135deg, #ffe0ef, #ffd4d4);">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+          <span class="doctor-avail">Available</span>
+        </div>
+        <div class="doctor-info">
+          <h3>Dr. Kamani Silva</h3>
+          <div class="doctor-spec">Senior Pediatrician</div>
+          <div class="doctor-exp">MBBS, DCH, MD • 14 years exp.</div>
+          <div class="doctor-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            <span>4.9 (98 reviews)</span>
+          </div>
+          <button class="doctor-book" onclick="openModal()">Book Appointment</button>
+        </div>
+      </div>
+      <div class="doctor-card" data-dept="surgery">
+        <div class="doctor-photo" style="background: linear-gradient(135deg, #e8eeff, #dce8ff);">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+          <span class="doctor-avail">Available</span>
+        </div>
+        <div class="doctor-info">
+          <h3>Dr. Roshan Fernando</h3>
+          <div class="doctor-spec">Laparoscopic Surgeon</div>
+          <div class="doctor-exp">MBBS, MS, FACS • 20 years exp.</div>
+          <div class="doctor-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            <span>4.8 (211 reviews)</span>
+          </div>
+          <button class="doctor-book" onclick="openModal()">Book Appointment</button>
+        </div>
+      </div>
+      <div class="doctor-card" data-dept="neurology">
+        <div class="doctor-photo" style="background: linear-gradient(135deg, #f3eeff, #ead4ff);">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+          <span class="doctor-avail" style="background:#fbbf24">On Leave</span>
+        </div>
+        <div class="doctor-info">
+          <h3>Dr. Niluka Jayawardena</h3>
+          <div class="doctor-spec">Consultant Neurologist</div>
+          <div class="doctor-exp">MBBS, MD (Neuro) • 16 years exp.</div>
+          <div class="doctor-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            <span>4.9 (76 reviews)</span>
+          </div>
+          <button class="doctor-book" onclick="openModal()">Book Appointment</button>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+      <a href="#" class="btn btn-outline">View All 80+ Doctors</a>
+    </div>
+  </div>
+</section>
+
+<!-- APPOINTMENT SECTION -->
+<section class="appointment-section section" id="appointment">
+  <div class="container">
+    <div class="appt-inner">
+      <div class="appt-info">
+        <div class="tag">Easy Booking</div>
+        <h2>Book Your Appointment in Minutes</h2>
+        <p>Skip the waiting room. Schedule your visit online and we'll confirm within 30 minutes. Walk-ins always welcome too.</p>
+        <div class="appt-feature">
+          <div class="appt-feature-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+          </div>
+          <span>Instant confirmation via SMS & email</span>
+        </div>
+        <div class="appt-feature">
+          <div class="appt-feature-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+          </div>
+          <span>Choose your preferred date & time slot</span>
+        </div>
+        <div class="appt-feature">
+          <div class="appt-feature-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+          </div>
+          <span>Select from 80+ specialist doctors</span>
+        </div>
+        <div class="appt-feature">
+          <div class="appt-feature-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          </div>
+          <span>Reminder calls 24 hours before your visit</span>
+        </div>
+      </div>
+      <div class="appt-form-card">
+        <h3>Schedule a Visit</h3>
+        <div id="appointmentForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" id="apptName" placeholder="Your full name" />
+              <div class="error-msg" id="apptNameErr"></div>
+            </div>
+            <div class="form-group">
+              <label>Phone Number *</label>
+              <input type="tel" id="apptPhone" placeholder="+94 77 xxx xxxx" />
+              <div class="error-msg" id="apptPhoneErr"></div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="apptEmail" placeholder="your@email.com" />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Department *</label>
+              <select id="apptDept">
+                <option value="">Select Department</option>
+                <option>Cardiology</option>
+                <option>Pediatrics</option>
+                <option>General Surgery</option>
+                <option>Neurology</option>
+                <option>Gynaecology</option>
+                <option>Orthopaedics</option>
+                <option>Dermatology</option>
+                <option>Oncology</option>
+                <option>General Medicine</option>
+              </select>
+              <div class="error-msg" id="apptDeptErr"></div>
+            </div>
+            <div class="form-group">
+              <label>Preferred Date *</label>
+              <input type="date" id="apptDate" />
+              <div class="error-msg" id="apptDateErr"></div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Brief Description of Concern</label>
+            <textarea id="apptNote" rows="3" placeholder="Describe your symptoms or reason for visit..."></textarea>
+          </div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="submitAppointment()">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+            Confirm Appointment
+          </button>
+          <p style="text-align:center;font-size:12px;color:rgba(255,255,255,0.6);margin-top:12px;color:#9aa3b8;">🔒 Your information is 100% secure and private</p>
+        </div>
+        <div class="form-success" id="appointmentSuccess">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+          <h4>Appointment Requested!</h4>
+          <p>Thank you! We'll call you within 30 minutes to confirm your appointment slot.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials section" id="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <div class="tag">Patient Stories</div>
+      <h2 class="section-title">What Our Patients Say</h2>
+      <p class="section-subtitle">Real experiences from real patients who trusted us with their care.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card featured">
+        <div class="testimonial-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testimonial-text">"After my heart surgery at Thejana Hospital, I was amazed by the level of care. Dr. Perera and the entire cardiac team were exceptional. I walked out feeling completely reassured and well looked after."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">RP</div>
+          <div>
+            <div class="author-name">Ranasinghe Pieris</div>
+            <div class="author-type">Cardiac Surgery Patient</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testimonial-text">"I brought my 3-year-old daughter here with a high fever. Dr. Kamani was so gentle and professional. Within hours, she was on the right treatment. The children's ward is lovely and comfortable."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">SA</div>
+          <div>
+            <div class="author-name">Sameera Abewickrama</div>
+            <div class="author-type">Parent — Pediatrics Ward</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testimonial-text">"The online appointment booking is seamless! I booked, got a confirmation SMS in 20 minutes, and saw the doctor on time. The facilities are modern and the staff is genuinely caring."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">NK</div>
+          <div>
+            <div class="author-name">Nisha Karunaratne</div>
+            <div class="author-type">General Medicine Patient</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EMERGENCY SECTION -->
+<section class="emergency-section" id="emergency">
+  <div class="container">
+    <div class="emergency-inner">
+      <div class="tag" style="background:rgba(229,57,53,0.2);color:#ff6b6b;border:1px solid rgba(229,57,53,0.3);">🚨 Emergency Services</div>
+      <div class="emergency-number">24/7</div>
+      <h2>Always Here When<br/>You Need Us Most</h2>
+      <p>Our Emergency Department is fully staffed around the clock with senior doctors, trauma specialists, and critical care nurses ready to act immediately.</p>
+      <div class="emergency-actions">
+        <a href="tel:+94112345678" class="btn btn-emergency btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          Emergency: +94 11 234 5678
+        </a>
+        <a href="tel:+94117654321" class="btn btn-white btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" style="display:none"/><path d="M18.92 5.01C18.72 4.42 18.16 4 17.5 4h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-6.99zM6.85 6h10.29l1.08 4H5.77L6.85 6zM19 18H5v-6h14v6z"/></svg>
+          Ambulance: +94 11 765 4321
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="section" id="blog">
+  <div class="container">
+    <div class="section-header">
+      <div class="tag">Health Insights</div>
+      <h2 class="section-title">Latest Health Articles</h2>
+      <p class="section-subtitle">Expert health tips, medical updates, and wellness advice from our specialist team.</p>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <div class="blog-img">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z"/></svg>
+        </div>
+        <div class="blog-content">
+          <div class="blog-cat">Cardiology</div>
+          <h3>5 Warning Signs of Heart Disease You Should Never Ignore</h3>
+          <p>Learn about the early symptoms that could indicate cardiovascular problems and when to seek immediate medical attention.</p>
+          <div class="blog-meta">
+            <span>Dr. Sunil Perera</span>
+            <span>•</span>
+            <span>5 min read</span>
+            <span>•</span>
+            <span>March 28, 2025</span>
+          </div>
+          <a href="#" class="blog-read-more">Read Article →</a>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img" style="background: linear-gradient(135deg, #e8f8f0, #c8f0da);">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="color:#1bba6a"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+        </div>
+        <div class="blog-content">
+          <div class="blog-cat">Pediatrics</div>
+          <h3>Childhood Vaccinations: A Complete Guide for Sri Lankan Parents</h3>
+          <p>An easy-to-follow guide covering all essential childhood vaccines, schedules, and what to expect at each visit.</p>
+          <div class="blog-meta">
+            <span>Dr. Kamani Silva</span>
+            <span>•</span>
+            <span>7 min read</span>
+            <span>•</span>
+            <span>March 15, 2025</span>
+          </div>
+          <a href="#" class="blog-read-more">Read Article →</a>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img" style="background: linear-gradient(135deg, #f3eeff, #ead4ff);">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="color:#7c3aed"><path d="M11 7h2v2h-2zm0 4h2v6h-2zm1-9C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
+        </div>
+        <div class="blog-content">
+          <div class="blog-cat">Neurology</div>
+          <h3>Understanding Migraines: Triggers, Treatment, and Prevention</h3>
+          <p>A comprehensive look at migraine management — from identifying personal triggers to the latest treatment options.</p>
+          <div class="blog-meta">
+            <span>Dr. Niluka Jayawardena</span>
+            <span>•</span>
+            <span>6 min read</span>
+            <span>•</span>
+            <span>March 5, 2025</span>
+          </div>
+          <a href="#" class="blog-read-more">Read Article →</a>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+      <a href="#" class="btn btn-outline">View All Articles</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT + MAP -->
+<section class="contact-section section" id="contact">
+  <div class="container">
+    <div class="contact-inner">
+      <div class="contact-info">
+        <div class="tag">Find Us</div>
+        <h2>Visit Thejana Hospital</h2>
+        <p>We're centrally located and easily accessible. Come in anytime — our doors are always open.</p>
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          </div>
+          <div>
+            <strong>Address</strong>
+            <span>No. 42, Kandy Road, Kelaniya,<br/>Western Province, Sri Lanka</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          </div>
+          <div>
+            <strong>Phone</strong>
+            <span>Main: +94 11 234 5678<br/>Emergency: +94 11 765 4321</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </div>
+          <div>
+            <strong>Email</strong>
+            <span>info@thejanahospital.lk<br/>appointments@thejanahospital.lk</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+          </div>
+          <div>
+            <strong>Opening Hours</strong>
+            <span>Outpatient: Mon–Sat 7:00 AM – 9:00 PM<br/>Emergency: 24 Hours, 7 Days a Week</span>
+          </div>
+        </div>
+        <div class="map-placeholder">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          <p>Google Maps Integration — No. 42, Kandy Road, Kelaniya</p>
+          <a href="https://maps.google.com" target="_blank" class="btn btn-primary" style="margin-top:8px;">Open in Google Maps</a>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <h3>Send Us a Message</h3>
+        <div id="contactForm">
+          <div class="form-group">
+            <label>Your Name *</label>
+            <input type="text" id="cName" placeholder="Full name" />
+            <div class="error-msg" id="cNameErr"></div>
+          </div>
+          <div class="form-group">
+            <label>Phone Number *</label>
+            <input type="tel" id="cPhone" placeholder="+94 77 xxx xxxx" />
+            <div class="error-msg" id="cPhoneErr"></div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="cEmail" placeholder="your@email.com" />
+          </div>
+          <div class="form-group">
+            <label>Subject *</label>
+            <select id="cSubject">
+              <option value="">Select a subject</option>
+              <option>General Inquiry</option>
+              <option>Appointment Query</option>
+              <option>Medical Records</option>
+              <option>Billing & Insurance</option>
+              <option>Feedback / Complaint</option>
+              <option>International Patient Services</option>
+            </select>
+            <div class="error-msg" id="cSubjectErr"></div>
+          </div>
+          <div class="form-group">
+            <label>Message *</label>
+            <textarea id="cMessage" rows="4" placeholder="How can we help you?"></textarea>
+            <div class="error-msg" id="cMessageErr"></div>
+          </div>
+          <button class="btn btn-primary" style="width:100%;justify-content:center;" onclick="submitContact()">
+            Send Message
+          </button>
+        </div>
+        <div class="form-success" id="contactSuccess">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+          <h4>Message Sent!</h4>
+          <p>Thank you for reaching out. Our team will reply within 24 hours.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-mark">
+            <svg viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2zm-7 14a1 1 0 01-1-1v-4H7a1 1 0 010-2h4V6a1 1 0 012 0v4h4a1 1 0 010 2h-4v4a1 1 0 01-1 1z"/></svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-name">Thejana Hospital</span>
+            <span class="logo-tagline">Excellence in Healthcare</span>
+          </div>
+        </div>
+        <p>Delivering compassionate, high-quality healthcare to the people of Sri Lanka and beyond since 2000. Your health and dignity are at the heart of everything we do.</p>
+        <div class="footer-socials">
+          <button class="social-btn" title="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </button>
+          <button class="social-btn" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </button>
+          <button class="social-btn" title="Twitter/X">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+          </button>
+          <button class="social-btn" title="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#doctors">Find a Doctor</a></li>
+          <li><a href="#appointment">Book Appointment</a></li>
+          <li><a href="#emergency">Emergency Services</a></li>
+          <li><a href="#blog">Health Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Departments</h4>
+        <ul>
+          <li><a href="#">Cardiology</a></li>
+          <li><a href="#">Pediatrics</a></li>
+          <li><a href="#">General Surgery</a></li>
+          <li><a href="#">Neurology</a></li>
+          <li><a href="#">Gynaecology</a></li>
+          <li><a href="#">Orthopaedics</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Patient Info</h4>
+        <ul>
+          <li><a href="#">Visitor Policy</a></li>
+          <li><a href="#">Insurance & Billing</a></li>
+          <li><a href="#">International Patients</a></li>
+          <li><a href="#">Patient Rights</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Thejana Hospital (Pvt) Ltd. All rights reserved. Reg. No. PV00045678</p>
+      <div class="footer-cert">
+        <span class="cert-badge">JCI Accredited</span>
+        <span class="cert-badge">ISO 9001:2015</span>
+        <span class="cert-badge">MOH Approved</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="floating-btn">
+  <div class="float-item">
+    <span class="float-label">Emergency Call</span>
+    <a href="tel:+94112345678" class="float-cta-btn call">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+    </a>
+  </div>
+  <div class="float-item">
+    <span class="float-label">Book Appointment</span>
+    <button class="float-cta-btn appt" onclick="openModal()">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
+    </button>
+  </div>
+</div>
+
+<!-- APPOINTMENT MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="handleOverlayClick(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <h3>Book an Appointment</h3>
+    <p>Fill in your details and we'll confirm your slot within 30 minutes.</p>
+    <div id="modalForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" id="mName" placeholder="Your name" />
+          <div class="error-msg" id="mNameErr"></div>
+        </div>
+        <div class="form-group">
+          <label>Phone *</label>
+          <input type="tel" id="mPhone" placeholder="+94 77 xxx xxxx" />
+          <div class="error-msg" id="mPhoneErr"></div>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Department *</label>
+        <select id="mDept">
+          <option value="">Select Department</option>
+          <option>Cardiology</option>
+          <option>Pediatrics</option>
+          <option>General Surgery</option>
+          <option>Neurology</option>
+          <option>Gynaecology</option>
+          <option>Orthopaedics</option>
+          <option>Dermatology</option>
+          <option>General Medicine</option>
+        </select>
+        <div class="error-msg" id="mDeptErr"></div>
+      </div>
+      <div class="form-group">
+        <label>Preferred Date *</label>
+        <input type="date" id="mDate" />
+        <div class="error-msg" id="mDateErr"></div>
+      </div>
+      <button class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px;" onclick="submitModal()">
+        Confirm Appointment
+      </button>
+    </div>
+    <div class="form-success" id="modalSuccess">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+      <h4>You're All Set!</h4>
+      <p>We'll call you shortly to confirm your appointment time.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Header scroll shadow
+  window.addEventListener('scroll', () => {
+    document.getElementById('header').classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  // Mobile nav toggle
+  function toggleMobileNav() {
+    document.getElementById('mobileNav').classList.toggle('open');
+  }
+
+  // Set min date for date inputs
+  const today = new Date().toISOString().split('T')[0];
+  document.querySelectorAll('input[type="date"]').forEach(el => el.min = today);
+
+  // Modal
+  function openModal() {
+    document.getElementById('modalOverlay').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal() {
+    document.getElementById('modalOverlay').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function handleOverlayClick(e) {
+    if (e.target === document.getElementById('modalOverlay')) closeModal();
+  }
+
+  // Validation helper
+  function validate(id, errId, msg) {
+    const el = document.getElementById(id);
+    const err = document.getElementById(errId);
+    if (!el.value.trim()) {
+      el.classList.add('error');
+      err.textContent = msg;
+      return false;
+    }
+    el.classList.remove('error');
+    err.textContent = '';
+    return true;
+  }
+
+  // Doctor filter
+  function filterDoctors(btn, dept) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.doctor-card').forEach(card => {
+      card.style.display = (dept === 'all' || card.dataset.dept === dept) ? '' : 'none';
+    });
+  }
+
+  // Submit Appointment (main section)
+  function submitAppointment() {
+    let valid = true;
+    valid = validate('apptName', 'apptNameErr', 'Please enter your name') && valid;
+    valid = validate('apptPhone', 'apptPhoneErr', 'Please enter your phone number') && valid;
+    valid = validate('apptDept', 'apptDeptErr', 'Please select a department') && valid;
+    valid = validate('apptDate', 'apptDateErr', 'Please select a date') && valid;
+    if (valid) {
+      document.getElementById('appointmentForm').style.display = 'none';
+      document.getElementById('appointmentSuccess').classList.add('show');
+    }
+  }
+
+  // Submit Modal
+  function submitModal() {
+    let valid = true;
+    valid = validate('mName', 'mNameErr', 'Name is required') && valid;
+    valid = validate('mPhone', 'mPhoneErr', 'Phone is required') && valid;
+    valid = validate('mDept', 'mDeptErr', 'Select a department') && valid;
+    valid = validate('mDate', 'mDateErr', 'Select a date') && valid;
+    if (valid) {
+      document.getElementById('modalForm').style.display = 'none';
+      document.getElementById('modalSuccess').classList.add('show');
+      setTimeout(closeModal, 3000);
+    }
+  }
+
+  // Submit Contact
+  function submitContact() {
+    let valid = true;
+    valid = validate('cName', 'cNameErr', 'Please enter your name') && valid;
+    valid = validate('cPhone', 'cPhoneErr', 'Please enter your phone') && valid;
+    valid = validate('cSubject', 'cSubjectErr', 'Please select a subject') && valid;
+    valid = validate('cMessage', 'cMessageErr', 'Please enter a message') && valid;
+    if (valid) {
+      document.getElementById('contactForm').style.display = 'none';
+      document.getElementById('contactSuccess').classList.add('show');
+    }
+  }
+
+  // Counter animation
+  function animateCounter(el, target, suffix = '') {
+    let count = 0;
+    const step = Math.ceil(target / 60);
+    const timer = setInterval(() => {
+      count = Math.min(count + step, target);
+      el.textContent = count.toLocaleString() + suffix;
+      if (count >= target) clearInterval(timer);
+    }, 30);
+  }
+
+  // Intersection observer for counters
+  const counters = document.querySelectorAll('.trust-num');
+  const targets = [25, 150000, 80, 98];
+  const suffixes = ['+', '+', '+', '%'];
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        counters.forEach((el, i) => animateCounter(el, targets[i], suffixes[i]));
+        obs.disconnect();
+      }
+    });
+  }, { threshold: 0.5 });
+  if (counters.length) obs.observe(counters[0]);
+
+  // Smooth nav link active state
+  const sections = document.querySelectorAll('section[id], div[id="home"]');
+  const navLinks = document.querySelectorAll('nav a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(sec => {
+      if (window.scrollY >= sec.offsetTop - 100) current = sec.id;
+    });
+    navLinks.forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  });
+
+  // Animate elements on scroll
+  const fadeEls = document.querySelectorAll('.service-card, .doctor-card, .blog-card, .testimonial-card');
+  const fadeObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.style.opacity = '1';
+        e.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+  fadeEls.forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(24px)';
+    el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+    fadeObs.observe(el);
+  });
+
+  // Keyboard close modal
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+</script>
+</body>
+</html>
